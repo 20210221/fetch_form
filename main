@@ -1,0 +1,12 @@
+const form = new FormData();
+form.append('ID', IDStuden);
+form.append('action', 1);
+form.append('type', 'C');
+
+
+fetch('web_service.php', {
+  method: 'POST',
+  body: form
+})
+.then(res => res.json())
+.then(req => console.log(req));
